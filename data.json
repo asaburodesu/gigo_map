@@ -591,6 +591,19 @@
       "",
       "茨城県",
       "",
+      "36.62643000",
+      "140.66986600",
+      "GiGO日立",
+      "茨城県日立市田尻町3-26-1",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGO日立%20茨城県日立市田尻町3-26-1",
+      "https://www.gigo.co.jp/shops/hitachi",
+      ""
+    ],
+    [
+      "",
+      "茨城県",
+      "",
       "36.61690600",
       "140.67823210",
       "GiGO SEAMARK SQUARE",
@@ -754,19 +767,6 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGOヨークベニマル御幸ヶ原%20栃木県宇都宮市御幸ケ原町50-1 ヨークベニマル御幸ヶ原店 1F",
       "https://www.gigo.co.jp/shops/miyukigahara",
-      ""
-    ],
-    [
-      "",
-      "栃木県",
-      "",
-      "36.32257970",
-      "139.44998290",
-      "GiGO足利朝倉",
-      "栃木県足利市朝倉町244-1",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGO足利朝倉%20栃木県足利市朝倉町244-1",
-      "https://www.gigo.co.jp/shops/ashikaga-asakura",
       ""
     ],
     [
@@ -1826,32 +1826,6 @@
       "",
       "東京都",
       "",
-      "35.60845870",
-      "139.66759150",
-      "GiGO自由が丘",
-      "東京都目黒区自由が丘2-10-9",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGO自由が丘%20東京都目黒区自由が丘2-10-9",
-      "https://www.gigo.co.jp/shops/jiyugaoka",
-      ""
-    ],
-    [
-      "",
-      "東京都",
-      "",
-      "35.58993780",
-      "139.72829350",
-      "GiGO大森",
-      "東京都大田区山王2-1-5",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGO大森%20東京都大田区山王2-1-5",
-      "https://www.gigo.co.jp/shops/omori",
-      ""
-    ],
-    [
-      "",
-      "東京都",
-      "",
       "35.57259360",
       "139.70217890",
       "GiGO池上",
@@ -2691,6 +2665,19 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGO MEGAドン・キホーテUNY石和%20山梨県笛吹市石和町窪中島154 MEGAﾞドン･キホーテUNY石和店 2F",
       "https://www.gigo.co.jp/shops/d-isawa",
+      ""
+    ],
+    [
+      "",
+      "長野県",
+      "",
+      "36.41274220",
+      "138.26197530",
+      "GiGO上田",
+      "長野県上田市上田1847-1",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGO上田%20長野県上田市上田1847-1",
+      "https://www.gigo.co.jp/shops/ueda",
       ""
     ],
     [
@@ -3711,19 +3698,6 @@
       "",
       "兵庫県",
       "",
-      "34.70425210",
-      "135.22832340",
-      "GiGOフェニックスプラザ摩耶",
-      "兵庫県神戸市灘区味泥町6番1号",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGOフェニックスプラザ摩耶%20兵庫県神戸市灘区味泥町6番1号",
-      "https://www.gigo.co.jp/shops/maya",
-      ""
-    ],
-    [
-      "",
-      "兵庫県",
-      "",
       "34.67927300",
       "135.18270700",
       "GiGO神戸umieサウスモール",
@@ -4255,6 +4229,19 @@
     ],
     [
       "",
+      "愛媛県",
+      "",
+      "34.05619610",
+      "132.97981600",
+      "GiGOそよら今治馬越",
+      "愛媛県今治市馬越町4-8-1 そよら今治馬越 3F",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGOそよら今治馬越%20愛媛県今治市馬越町4-8-1 そよら今治馬越 3F",
+      "https://www.gigo.co.jp/shops/imabari-umagoe",
+      ""
+    ],
+    [
+      "",
       "高知県",
       "",
       "33.54304130",
@@ -4563,19 +4550,6 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGOイオンタウン姶良%20鹿児島県姶良市西餠田264-1 イオンタウン姶良店西街区 3F",
       "https://www.gigo.co.jp/shops/a-aira",
-      ""
-    ],
-    [
-      "",
-      "沖縄県",
-      "",
-      "26.21441450",
-      "127.68214690",
-      "GiGO那覇国際通り",
-      "沖縄県那覇市久茂地3-3-20 Mビル那覇国際通りI",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGO那覇国際通り%20沖縄県那覇市久茂地3-3-20 Mビル那覇国際通りI",
-      "https://www.gigo.co.jp/shops/naha-kokusaidori",
       ""
     ],
     [
