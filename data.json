@@ -149,19 +149,6 @@
       "",
       "北海道",
       "",
-      "42.65673610",
-      "141.64414800",
-      "GiGOイオンモール苫小牧",
-      "北海道苫小牧市柳町3丁目1番20号 イオンモール苫小牧 2F",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGOイオンモール苫小牧%20北海道苫小牧市柳町3丁目1番20号 イオンモール苫小牧 2F",
-      "https://www.gigo.co.jp/shops/a-tomakomai",
-      ""
-    ],
-    [
-      "",
-      "北海道",
-      "",
       "42.85408080",
       "141.62654310",
       "GiGOちとせモール",
@@ -312,6 +299,19 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGO名取%20宮城県名取市飯野坂土城堀57-1",
       "https://www.gigo.co.jp/shops/natori",
+      ""
+    ],
+    [
+      "",
+      "宮城県",
+      "",
+      "38.16122580",
+      "140.85714680",
+      "GiGOホームセンタームサシ名取",
+      "宮城県名取市愛島郷1-1-1 ホームセンタームサシ名取店 2F",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGOホームセンタームサシ名取%20宮城県名取市愛島郷1-1-1 ホームセンタームサシ名取店 2F",
+      "https://www.gigo.co.jp/shops/natori-medeshimanosato",
       ""
     ],
     [
@@ -533,6 +533,19 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGOヨークベニマルいわき泉%20福島県いわき市泉滝尻3丁目12-26 ヨークベニマル泉店 1F",
       "https://www.gigo.co.jp/shops/iwaki-izumi",
+      ""
+    ],
+    [
+      "",
+      "福島県",
+      "",
+      "37.11920690",
+      "140.19447060",
+      "GiGO白河",
+      "福島県白河市新高山1-1 メガステージ白河内",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGO白河%20福島県白河市新高山1-1 メガステージ白河内",
+      "https://www.gigo.co.jp/shops/shirakawa",
       ""
     ],
     [
@@ -1098,6 +1111,19 @@
       "",
       "埼玉県",
       "",
+      "36.09620670",
+      "139.46630450",
+      "GiGOフジモール吹上",
+      "埼玉県鴻巣市袋90-1 フジモール吹上 2F",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGOフジモール吹上%20埼玉県鴻巣市袋90-1 フジモール吹上 2F",
+      "https://www.gigo.co.jp/shops/saitama-fukiage",
+      ""
+    ],
+    [
+      "",
+      "埼玉県",
+      "",
       "36.12040760",
       "139.23305760",
       "GiGO花園",
@@ -1105,19 +1131,6 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGO花園%20埼玉県深谷市荒川359",
       "https://www.gigo.co.jp/shops/saitama-hanazono",
-      ""
-    ],
-    [
-      "",
-      "埼玉県",
-      "",
-      "36.18135020",
-      "139.29887870",
-      "GiGOアリオ深谷",
-      "埼玉県深谷市上柴町西4-2-14 アリオ深谷店 2F",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGOアリオ深谷%20埼玉県深谷市上柴町西4-2-14 アリオ深谷店 2F",
-      "https://www.gigo.co.jp/shops/fukaya",
       ""
     ],
     [
@@ -1261,6 +1274,32 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGOワカバウォーク%20埼玉県鶴ヶ島市富士見1-2-1 ワカバウォーク 2F",
       "https://www.gigo.co.jp/shops/saitama-wakaba",
+      ""
+    ],
+    [
+      "",
+      "埼玉県",
+      "",
+      "35.86490900",
+      "139.50019080",
+      "GiGOビバモール埼玉大井",
+      "埼玉県ふじみ野市西鶴ケ岡1-3-15 ビバモール埼玉大井 2F",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGOビバモール埼玉大井%20埼玉県ふじみ野市西鶴ケ岡1-3-15 ビバモール埼玉大井 2F",
+      "https://www.gigo.co.jp/shops/saitamaooi",
+      ""
+    ],
+    [
+      "",
+      "千葉県",
+      "",
+      "35.61152970",
+      "140.11588290",
+      "GiGO千葉",
+      "千葉県千葉市中央区富士見2-4-1",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGO千葉%20千葉県千葉市中央区富士見2-4-1",
+      "https://www.gigo.co.jp/shops/chiba",
       ""
     ],
     [
@@ -2021,19 +2060,6 @@
       "",
       "東京都",
       "",
-      "35.65098490",
-      "139.54423110",
-      "GiGO調布",
-      "東京都調布市布田4-2-12 シーエフビル 1-3F",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGO調布%20東京都調布市布田4-2-12 シーエフビル 1-3F",
-      "https://www.gigo.co.jp/shops/chofu",
-      ""
-    ],
-    [
-      "",
-      "東京都",
-      "",
       "35.64675930",
       "139.56412490",
       "GiGOイトーヨーカドー国領",
@@ -2106,6 +2132,19 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGOアメリア町田根岸ショッピングセンター%20東京都町田市根岸2丁目18番地1号 アメリア町田根岸店 2F",
       "https://www.gigo.co.jp/shops/machida-negishi",
+      ""
+    ],
+    [
+      "",
+      "東京都",
+      "",
+      "35.55508730",
+      "139.44240670",
+      "GiGOままともプラザ町田",
+      "東京都町田市旭町1-24-1 ままともプラザ町田店内 2F",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGOままともプラザ町田%20東京都町田市旭町1-24-1 ままともプラザ町田店内 2F",
+      "https://www.gigo.co.jp/shops/machida-asahi",
       ""
     ],
     [
@@ -3295,8 +3334,8 @@
       "",
       "京都府",
       "",
-      "34.93657840",
-      "135.79396440",
+      "34.89368600",
+      "135.78040520",
       "GiGO MOMOテラス京都伏見",
       "京都府京都市伏見区桃山町山ノ下32 京都ショッピングセンタービル別館 2F",
       "",
@@ -3588,6 +3627,19 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGOビバモール寝屋川%20大阪府寝屋川市寝屋南2-22-2 ビバモール寝屋川モール棟 2F",
       "https://www.gigo.co.jp/shops/neyagawa-neyaminami",
+      ""
+    ],
+    [
+      "",
+      "大阪府",
+      "",
+      "34.78346450",
+      "135.62340410",
+      "GiGOアル・プラザ香里園",
+      "大阪府寝屋川市日新町5番5号",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGOアル・プラザ香里園%20大阪府寝屋川市日新町5番5号",
+      "https://www.gigo.co.jp/shops/korien",
       ""
     ],
     [
@@ -3958,19 +4010,6 @@
       "",
       "岡山県",
       "",
-      "34.60395890",
-      "133.94098890",
-      "GiGO天満屋ハピータウン岡南",
-      "岡山県岡山市南区築港新町1-18-5 天満屋ハピータウン岡南店 3F",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGO天満屋ハピータウン岡南%20岡山県岡山市南区築港新町1-18-5 天満屋ハピータウン岡南店 3F",
-      "https://www.gigo.co.jp/shops/okayama-konan",
-      ""
-    ],
-    [
-      "",
-      "岡山県",
-      "",
       "34.58379280",
       "133.76990840",
       "GiGO倉敷",
@@ -4043,6 +4082,19 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGO LECT広島%20広島県広島市西区扇2丁目1-45 LECT広島 2F",
       "https://www.gigo.co.jp/shops/lect-hiroshima",
+      ""
+    ],
+    [
+      "",
+      "広島県",
+      "",
+      "34.37563550",
+      "132.39363100",
+      "GiGOアルパーク北棟",
+      "広島県広島市西区草津南4-7-1 アルパーク北棟 2F",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGOアルパーク北棟%20広島県広島市西区草津南4-7-1 アルパーク北棟 2F",
+      "https://www.gigo.co.jp/shops/alpark",
       ""
     ],
     [
