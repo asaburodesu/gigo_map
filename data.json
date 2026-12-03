@@ -149,6 +149,19 @@
       "",
       "北海道",
       "",
+      "42.65673610",
+      "141.64414800",
+      "GiGOイオンモール苫小牧",
+      "北海道苫小牧市柳町3丁目1番20号 イオンモール苫小牧 2F",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGOイオンモール苫小牧%20北海道苫小牧市柳町3丁目1番20号 イオンモール苫小牧 2F",
+      "https://www.gigo.co.jp/shops/a-tomakomai",
+      ""
+    ],
+    [
+      "",
+      "北海道",
+      "",
       "42.85408080",
       "141.62654310",
       "GiGOちとせモール",
@@ -1137,6 +1150,19 @@
       "",
       "埼玉県",
       "",
+      "36.18135020",
+      "139.29887870",
+      "GiGOアリオ深谷",
+      "埼玉県深谷市上柴町西4-2-14 アリオ深谷店 2F",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGOアリオ深谷%20埼玉県深谷市上柴町西4-2-14 アリオ深谷店 2F",
+      "https://www.gigo.co.jp/shops/fukaya",
+      ""
+    ],
+    [
+      "",
+      "埼玉県",
+      "",
       "35.96216090",
       "139.56650910",
       "GiGOアリオ上尾",
@@ -2054,6 +2080,19 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGO府中%20東京都府中市西原町1-6-2 府中クレッセ内",
       "https://www.gigo.co.jp/shops/fuchu",
+      ""
+    ],
+    [
+      "",
+      "東京都",
+      "",
+      "35.65098490",
+      "139.54423110",
+      "GiGO調布",
+      "東京都調布市布田4-2-12 シーエフビル 1-3F",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGO調布%20東京都調布市布田4-2-12 シーエフビル 1-3F",
+      "https://www.gigo.co.jp/shops/chofu",
       ""
     ],
     [
@@ -2990,19 +3029,6 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGO北岡崎%20愛知県岡崎市錦町2番地4",
       "https://www.gigo.co.jp/shops/kita-okazaki",
-      ""
-    ],
-    [
-      "",
-      "愛知県",
-      "",
-      "35.30917990",
-      "136.77149060",
-      "GiGO尾西",
-      "愛知県一宮市篭屋3丁目9番7号",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGO尾西%20愛知県一宮市篭屋3丁目9番7号",
-      "https://www.gigo.co.jp/shops/bisai",
       ""
     ],
     [
@@ -4010,6 +4036,19 @@
       "",
       "岡山県",
       "",
+      "34.60395890",
+      "133.94098890",
+      "GiGO天満屋ハピータウン岡南",
+      "岡山県岡山市南区築港新町1-18-5 天満屋ハピータウン岡南店 3F",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGO天満屋ハピータウン岡南%20岡山県岡山市南区築港新町1-18-5 天満屋ハピータウン岡南店 3F",
+      "https://www.gigo.co.jp/shops/okayama-konan",
+      ""
+    ],
+    [
+      "",
+      "岡山県",
+      "",
       "34.58379280",
       "133.76990840",
       "GiGO倉敷",
@@ -4140,19 +4179,6 @@
       "",
       "広島県",
       "",
-      "34.47603850",
-      "133.31593300",
-      "GiGO福山",
-      "広島県福山市瀬戸町山北300",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGO福山%20広島県福山市瀬戸町山北300",
-      "https://www.gigo.co.jp/shops/fukuyama",
-      ""
-    ],
-    [
-      "",
-      "広島県",
-      "",
       "34.80376590",
       "132.85864760",
       "GiGOサングリーン",
@@ -4238,32 +4264,6 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGOそよら今治馬越%20愛媛県今治市馬越町4-8-1 そよら今治馬越 3F",
       "https://www.gigo.co.jp/shops/imabari-umagoe",
-      ""
-    ],
-    [
-      "",
-      "高知県",
-      "",
-      "33.54304130",
-      "133.49787970",
-      "GiGOフジグラン高知",
-      "高知県高知市朝倉東町52-15 フジグラン高知 3F",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGOフジグラン高知%20高知県高知市朝倉東町52-15 フジグラン高知 3F",
-      "https://www.gigo.co.jp/shops/kochi-asakurahigashi",
-      ""
-    ],
-    [
-      "",
-      "福岡県",
-      "",
-      "33.89634510",
-      "130.81969070",
-      "GiGOイオン戸畑ショッピングセンター",
-      "福岡県北九州市戸畑区汐井町2-2 イオン戸畑店 3F",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGOイオン戸畑ショッピングセンター%20福岡県北九州市戸畑区汐井町2-2 イオン戸畑店 3F",
-      "https://www.gigo.co.jp/shops/tobata",
       ""
     ],
     [
@@ -4420,19 +4420,6 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGO諫早%20長崎県諫早市小川町90-1",
       "https://www.gigo.co.jp/shops/isahaya",
-      ""
-    ],
-    [
-      "",
-      "熊本県",
-      "",
-      "32.78882670",
-      "130.68876110",
-      "GiGOアミュプラザくまもと",
-      "熊本県熊本市西区春日3-15-26 アミュプラザくまもと 6F",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGOアミュプラザくまもと%20熊本県熊本市西区春日3-15-26 アミュプラザくまもと 6F",
-      "https://www.gigo.co.jp/shops/kumamoto",
       ""
     ],
     [
