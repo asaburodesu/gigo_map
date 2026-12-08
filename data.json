@@ -32,19 +32,6 @@
       "",
       "北海道",
       "",
-      "43.05643470",
-      "141.35283080",
-      "GiGOすすきの",
-      "北海道札幌市中央区南三条西4-11 シルバービルB区画",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGOすすきの%20北海道札幌市中央区南三条西4-11 シルバービルB区画",
-      "https://www.gigo.co.jp/shops/sapporo-susukino",
-      ""
-    ],
-    [
-      "",
-      "北海道",
-      "",
       "43.06750060",
       "141.34601120",
       "GiGO札幌駅西口",
@@ -1053,6 +1040,19 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGO川口%20埼玉県川口市東領家2-2-10",
       "https://www.gigo.co.jp/shops/kawaguchi",
+      ""
+    ],
+    [
+      "",
+      "埼玉県",
+      "",
+      "35.83772350",
+      "139.72389180",
+      "GiGOイオンモール川口",
+      "埼玉県川口市安行領根岸3180 イオンモール川口 2F",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGOイオンモール川口%20埼玉県川口市安行領根岸3180 イオンモール川口 2F",
+      "https://www.gigo.co.jp/shops/a-kawaguchi",
       ""
     ],
     [
@@ -2255,8 +2255,8 @@
       "",
       "東京都",
       "",
-      "35.61685190",
-      "139.48207870",
+      "35.61655600",
+      "139.48243010",
       "GiGO SOCOLA若葉台",
       "東京都稲城市坂浜1325-1 SOCOLA若葉台 3F",
       "",
@@ -2327,6 +2327,32 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGO新杉田%20神奈川県横浜市磯子区杉田1-1-1",
       "https://www.gigo.co.jp/shops/shinsugita",
+      ""
+    ],
+    [
+      "",
+      "神奈川県",
+      "",
+      "35.53646120",
+      "139.63295850",
+      "GiGO綱島",
+      "神奈川県横浜市港北区綱島西2-6-29",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGO綱島%20神奈川県横浜市港北区綱島西2-6-29",
+      "https://www.gigo.co.jp/shops/tsunashima",
+      ""
+    ],
+    [
+      "",
+      "神奈川県",
+      "",
+      "35.43003430",
+      "139.56007220",
+      "GiGO西武東戸塚SCアネックス館",
+      "神奈川県横浜市戸塚区品濃町536-1 西武東戸塚S.C.アネックス館 7F",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGO西武東戸塚SCアネックス館%20神奈川県横浜市戸塚区品濃町536-1 西武東戸塚S.C.アネックス館 7F",
+      "https://www.gigo.co.jp/shops/higashitotsuka-annex",
       ""
     ],
     [
@@ -2665,19 +2691,6 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGO MEGAドン・キホーテUNY石和%20山梨県笛吹市石和町窪中島154 MEGAﾞドン･キホーテUNY石和店 2F",
       "https://www.gigo.co.jp/shops/d-isawa",
-      ""
-    ],
-    [
-      "",
-      "長野県",
-      "",
-      "36.41274220",
-      "138.26197530",
-      "GiGO上田",
-      "長野県上田市上田1847-1",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGO上田%20長野県上田市上田1847-1",
-      "https://www.gigo.co.jp/shops/ueda",
       ""
     ],
     [
@@ -3503,19 +3516,6 @@
       "",
       "大阪府",
       "",
-      "34.52397500",
-      "135.46023490",
-      "GiGOアリオ鳳",
-      "大阪府堺市西区鳳南町3-199-12 アリオ鳳店 3F",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGOアリオ鳳%20大阪府堺市西区鳳南町3-199-12 アリオ鳳店 3F",
-      "https://www.gigo.co.jp/shops/otori",
-      ""
-    ],
-    [
-      "",
-      "大阪府",
-      "",
       "34.54118720",
       "135.46498580",
       "GiGOイトーヨーカドー津久野",
@@ -3783,19 +3783,6 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGO姫路駅前%20兵庫県姫路市駅前町254 姫路OSビル B1",
       "https://www.gigo.co.jp/shops/himeji-ekimae",
-      ""
-    ],
-    [
-      "",
-      "兵庫県",
-      "",
-      "34.79811950",
-      "134.66863130",
-      "GiGOイオンモール姫路リバーシティー",
-      "兵庫県姫路市飾磨区細江2560 イオンモール姫路リバーシティ 2F",
-      "",
-      "https://twitter.com/intent/tweet?text=GiGOイオンモール姫路リバーシティー%20兵庫県姫路市飾磨区細江2560 イオンモール姫路リバーシティ 2F",
-      "https://www.gigo.co.jp/shops/a-himeji",
       ""
     ],
     [
@@ -4329,6 +4316,19 @@
       "",
       "https://twitter.com/intent/tweet?text=GiGOミーナ天神%20福岡県福岡市中央区天神4-3-8 ミーナ天神 7F",
       "https://www.gigo.co.jp/shops/mina-tenjin",
+      ""
+    ],
+    [
+      "",
+      "福岡県",
+      "",
+      "33.54852820",
+      "130.34710160",
+      "GiGOイオン野芥",
+      "福岡県福岡市早良区野芥2-1-6 イオン野芥店 2F",
+      "",
+      "https://twitter.com/intent/tweet?text=GiGOイオン野芥%20福岡県福岡市早良区野芥2-1-6 イオン野芥店 2F",
+      "https://www.gigo.co.jp/shops/noke",
       ""
     ],
     [
